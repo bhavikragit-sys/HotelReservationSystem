@@ -12,6 +12,7 @@ public class Main {
         ReservationService reservationService = new ReservationService();
         ReservationRepository reservationRepository = new ReservationRepository();
         boolean running = true;
+        System.out.println("This is a new line bro");
         while (running) {
             System.out.println("╔════════════════════════════════════════╗");
             System.out.println("║        HOTEL RESERVATION SYSTEM        ║");
